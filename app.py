@@ -7,7 +7,7 @@ import streamlit as st
 st.set_page_config(page_title='Transaction Monitor', layout='wide')
 
 # ---- load the trained model (made in the Colab notebook) ----
-bundle = joblib.load('model.joblib')
+bundle = joblib.load('model_not_ready.joblib')
 model = bundle['model']
 history_scores = bundle['history_scores']
 features = bundle['features']
